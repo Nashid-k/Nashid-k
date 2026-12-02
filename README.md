@@ -7,7 +7,7 @@ I build full-stack products with a focus on useful user experiences, maintainabl
 - **Backend:** Node.js, Express, NestJS, REST APIs
 - **Data & realtime:** MongoDB, Mongoose, Redis, Socket.IO, WebSockets, Yjs
 - **AI & developer tooling:** Gemini, OpenAI SDK, Groq, Monaco Editor
-- **Quality & delivery:** Vitest, Jest, Docker, Vercel, Render
+- **Quality & delivery:** Vitest, Jest, Git, Vercel, Render
 
 ---
 
